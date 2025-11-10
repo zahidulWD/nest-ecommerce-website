@@ -1,13 +1,12 @@
 import React from "react";
-import { IoIosArrowDown } from "react-icons/io";
 import { Link, NavLink } from "react-router-dom";
 import logo from "../assets/images/logo.png";
 import vactor from "../assets/images/Vector .png"
 
 const Header = () => {
   return (
-    <div className="sticky top-0 z-50 bg-[#FFFFFF] shadow-md backdrop-blur-lg transition-all duration-300">
-      <div className="container-custom">
+    <div className="sticky top-0 z-50 bg-[#FFFFFF] shadow-2xs backdrop-blur-lg transition-all duration-300">
+      <div className="max-w-6xl mx-auto ">
         <div className="flex items-center justify-between py-4">
           {/* Logo */}
           <Link to="/" className="flex-shrink-0">
@@ -94,10 +93,10 @@ const Header = () => {
 
           {/* Desktop Menu */}
           <div className="hidden lg:flex flex-1 justify-center">
-            <ul className="menu menu-horizontal gap-8 items-center bg-transparent">
+            <ul className="menu menu-horizontal gap-5 items-center bg-transparent">
               <li className="group">
                 <NavLink to="/" end className="hover:bg-transparent">
-                  <span className="relative inline-block text-base font-medium text-gray-700 hover:text-[#3BB77E] transition-colors">
+                  <span className="relative inline-block text-base font-bold text-gray-700 hover:text-[#3BB77E] transition-colors">
                     About
                     <span className="absolute left-0 bottom-[-2px] h-[2px] bg-[#3BB77E] w-0 group-hover:w-full transition-all"></span>
                   </span>
@@ -105,7 +104,7 @@ const Header = () => {
               </li>
               <li className="group">
                 <NavLink to="/" end className="hover:bg-transparent">
-                  <span className="relative inline-block text-base font-medium text-gray-700 hover:text-[#3BB77E] transition-colors">
+                  <span className="relative inline-block text-base font-bold text-gray-700 hover:text-[#3BB77E] transition-colors">
                     Shop 
                     <span className="absolute left-0 bottom-[-2px] h-[2px] bg-[#3BB77E] w-0 group-hover:w-full transition-all"></span>
                   </span>
@@ -113,7 +112,7 @@ const Header = () => {
               </li>
               <li className="group">
                 <NavLink to="/" end className="hover:bg-transparent">
-                  <span className="relative inline-block text-base font-medium text-gray-700 hover:text-[#3BB77E] transition-colors">
+                  <span className="relative inline-block text-base font-bold text-gray-700 hover:text-[#3BB77E] transition-colors">
                     Mega Menu 
                     <span className="absolute left-0 bottom-[-2px] h-[2px] bg-[#3BB77E] w-0 group-hover:w-full transition-all"></span>
                   </span>
@@ -121,7 +120,7 @@ const Header = () => {
               </li>
               <li className="group">
                 <NavLink to="/" end className="hover:bg-transparent">
-                  <span className="relative inline-block text-base font-medium text-gray-700 hover:text-[#3BB77E] transition-colors">
+                  <span className="relative inline-block text-base font-bold text-gray-700 hover:text-[#3BB77E] transition-colors">
                     Vendors 
                     <span className="absolute left-0 bottom-[-2px] h-[2px] bg-[#3BB77E] w-0 group-hover:w-full transition-all"></span>
                   </span>
@@ -129,7 +128,7 @@ const Header = () => {
               </li>
                             <li className="group">
                 <NavLink to="/" end className="hover:bg-transparent">
-                  <span className="relative inline-block text-base font-medium text-gray-700 hover:text-[#3BB77E] transition-colors">
+                  <span className="relative inline-block text-base font-bold text-gray-700 hover:text-[#3BB77E] transition-colors">
                     Blog  
                     <span className="absolute left-0 bottom-[-2px] h-[2px] bg-[#3BB77E] w-0 group-hover:w-full transition-all"></span>
                   </span>
@@ -137,7 +136,7 @@ const Header = () => {
               </li>
                             <li className="group">
                 <NavLink to="/" end className="hover:bg-transparent">
-                  <span className="relative inline-block text-base font-medium text-gray-700 hover:text-[#3BB77E] transition-colors">
+                  <span className="relative inline-block text-base font-bold text-gray-700 hover:text-[#3BB77E] transition-colors">
                     Pages  
                     <span className="absolute left-0 bottom-[-2px] h-[2px] bg-[#3BB77E] w-0 group-hover:w-full transition-all"></span>
                   </span>
@@ -145,7 +144,7 @@ const Header = () => {
               </li>
              <li className="group">
                 <NavLink to="/" end className="hover:bg-transparent">
-                  <span className="relative inline-block text-base font-medium text-gray-700 hover:text-[#3BB77E] transition-colors">
+                  <span className="relative inline-block text-base font-bold text-gray-700 hover:text-[#3BB77E] transition-colors">
                     Contact 
                     <span className="absolute left-0 bottom-[-2px] h-[2px] bg-[#3BB77E] w-0 group-hover:w-full transition-all"></span>
                   </span>
@@ -170,3 +169,4 @@ const Header = () => {
 };
 
 export default Header;
+
